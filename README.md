@@ -1,3 +1,3 @@
 hey, i'm laith.
 
-tinkerer of things, curious about how they work.
+i like building things and understanding how they work.
